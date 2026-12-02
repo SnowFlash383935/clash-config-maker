@@ -3,22 +3,64 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: (01) - [OpenRay] 🌐XX-675 (VMESS)
+- name: (01) - [OpenRay] 🇺🇸US-988 (VLESS)
+  type: vless
+  server: 15.204.97.216
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  udp: true
+  network: tcp
+  tls: true
+  servername: fuck.rkn
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+- name: (02) - [OpenRay] 🇺🇸US-1837 (VLESS)
+  type: vless
+  server: 15.204.97.209
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  udp: true
+  network: tcp
+  tls: true
+  servername: fuck.rkn
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+- name: (03) - [OpenRay] 🇺🇸US-1656 (VLESS)
+  type: vless
+  server: 15.204.97.195
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  udp: true
+  network: tcp
+  tls: true
+  servername: fuck.rkn
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+- name: '(04) - 🇨🇿 [SS] Чехия #4566 | РосТуннель t.me/rjsxrd (SS)'
+  type: ss
+  server: 45.86.51.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '(05) - 🇨🇦 [VM] Канада #431 | РосТуннель t.me/rjsxrd (VMESS)'
   type: vmess
-  server: www.shopify.com
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
   udp: true
-  network: ws
-  tls: true
-  servername: guanwang.awsno.com
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- name: (02) - [OpenRay] 🌐XX-29 (VMESS)
+  network: tcp
+  servername: learn.healthcarejobshubenhancemedicalprofessionalskillstoday.com
+- name: (06) - [OpenRay] 🌐XX-29 (VMESS)
   type: vmess
   server: 172.67.190.164
   port: 443
@@ -33,55 +75,6 @@ proxies:
     path: /hls/cctv5phd.m3u8
     headers:
       Host: guanwang.awsno.com
-- name: (03) - [OpenRay] 🇺🇸US-717 (VLESS)
-  type: vless
-  server: 38.107.232.36
-  port: 80
-  uuid: 18cf8db1-9f86-43f7-baa0-382efb7f2dfa
-  udp: true
-  network: ws
-  ws-opts:
-    path: /vless/
-- name: (04) - [OpenRay] 🇺🇸US-988 (VLESS)
-  type: vless
-  server: 15.204.97.216
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  udp: true
-  network: tcp
-  tls: true
-  servername: fuck.rkn
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-- name: (05) - [OpenRay] 🇺🇸US-1656 (VLESS)
-  type: vless
-  server: 15.204.97.195
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  udp: true
-  network: tcp
-  tls: true
-  servername: fuck.rkn
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-- name: (06) - [OpenRay] 🇺🇸US-1837 (VLESS)
-  type: vless
-  server: 15.204.97.209
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  udp: true
-  network: tcp
-  tls: true
-  servername: fuck.rkn
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
 - name: (07) - [OpenRay] 🇺🇸US-781 (VMESS)
   type: vmess
   server: 172.111.38.246
@@ -93,44 +86,95 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: (08) - [OpenRay] 🇺🇸US-30 (SS)
+- name: (08) - [OpenRay] 🌐XX-675 (VMESS)
+  type: vmess
+  server: www.shopify.com
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: guanwang.awsno.com
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- name: '(09) - 🇺🇸 [SS] США #46 | РосТуннель t.me/rjsxrd (SS)'
   type: ss
   server: 193.151.163.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '(09) - 🌀 CYBERPORTAL | White List Lite #91 t.me/rjsxrd (VMESS)'
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-- name: (10) - [OpenRay] 🇿🇦ZA-11 (SS)
+- name: '(10) - 🇺🇸 [SS] США #5063 | РосТуннель t.me/rjsxrd (SS)'
   type: ss
-  server: 185.230.230.18
+  server: 193.151.160.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: (11) - [OpenRay] 🇺🇸US-1190 (VLESS)
+- name: '(11) - 🇨🇭 [VL] Швейцария #922 | РосТуннель t.me/rjsxrd (VLESS)'
   type: vless
-  server: 151.101.1.242
-  port: 443
-  uuid: d072677e-98c2-4ff0-a38f-4853af740ee1
+  server: 138.124.86.230
+  port: 48115
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
   udp: true
-  network: ws
+  network: grpc
   tls: true
-  servername: minimize-evenness.cdn-content.com
-  client-fingerprint: unsafe
-  ws-opts:
-    path: /ws
-    headers:
-      Host: minimize-evenness.cdn-content.com
-- name: (12) - [OpenRay] 🇺🇸US-1121 (VLESS)
+  servername: 138-124-86-230.sslip.io
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
+- name: (12) - 🇷🇺 Russia (сервер) | 🇷🇺 Russia (выход 129.101.105.29) | @RaViraNet
+    t.me/rjsxrd (VLESS)
+  type: vless
+  server: 201.24.116.192
+  port: 443
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+  udp: true
+  network: grpc
+  tls: true
+  servername: vps3.nemnogogo.com
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+- name: '(13) - 🇺🇸 [VM] США #289 | РосТуннель t.me/rjsxrd (VMESS)'
+  type: vmess
+  server: 67.220.85.46
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: aes-128-gcm
+  udp: true
+  network: tcp
+- name: (14) - 🇷🇺 Russia (сервер) | 🇷🇺 Russia (выход 129.101.105.29) | @RaViraNet
+    t.me/rjsxrd (VLESS)
+  type: vless
+  server: 201.51.12.98
+  port: 443
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+  udp: true
+  network: grpc
+  tls: true
+  servername: vps3.nemnogogo.com
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+- name: (15) - 🇷🇺 Russia (сервер) | 🇷🇺 Russia (выход 129.101.105.29) | @RaViraNet
+    t.me/rjsxrd (VLESS)
+  type: vless
+  server: vps3.nemnogogo.com
+  port: 443
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+  udp: true
+  network: grpc
+  tls: true
+  servername: vps3.nemnogogo.com
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+- name: (16) - [OpenRay] 🇺🇸US-1121 (VLESS)
   type: vless
   server: 169.40.42.74
   port: 443
@@ -144,137 +188,20 @@ proxies:
   reality-opts:
     public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
     short-id: c39cc7310a
-- name: (13) - [OpenRay] 🇺🇸US-1900 (VLESS)
+- name: (17) - 🇷🇺 Russia (сервер) | 🇷🇺 Russia (выход 147.45.175.81) | @RaViraNet t.me/rjsxrd
+    (VLESS)
   type: vless
-  server: 169.40.42.229
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  udp: true
-  network: tcp
-  tls: true
-  servername: yahoo.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-- name: (14) - Бесплатный (VLESS)
-  type: vless
-  server: fdd919g.de40.h1clayd.shop
-  port: 443
-  uuid: 89424034-d8de-4173-98b6-ef0a85b8c98f
-  udp: true
-  network: grpc
-  tls: true
-  servername: fdd919g.de40.h1clayd.shop
-  client-fingerprint: safari
-  reality-opts:
-    public-key: 0_Q2mimWsTx9hOnAYlXSUkiFPP599SLbsjHpLWOHMzE
-    short-id: 9e2a54a22596a95d
-  grpc-opts:
-    grpc-service-name: ef359a01db50
-- name: (15) - 🇷🇺 Russia | 🌐 [*CIDR] t.me/rjsxrd (VLESS)
-  type: vless
-  server: 147.45.175.81
+  server: xsru1.ddnsfree.com
   port: 443
   uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
   udp: true
   network: grpc
   tls: true
   servername: xsru1.ddnsfree.com
-  client-fingerprint: edge
+  client-fingerprint: random
   grpc-opts:
     grpc-service-name: grpc-ru
-- name: (16) - Бесплатный (VLESS)
-  type: vless
-  server: 2.27.244.54
-  port: 443
-  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
-  udp: true
-  network: grpc
-  tls: true
-  servername: pl4.mediacorp.fyi
-  client-fingerprint: edge
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
-- name: (17) - [317ms (VLESS)
-  type: vless
-  server: 138.124.86.230
-  port: 48115
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-  udp: true
-  network: grpc
-  tls: true
-  servername: 138-124-86-230.sslip.io
-  grpc-opts:
-    grpc-service-name: 138-124-86-230-sslip-io
-- name: '(18) - 🇸🇪 Sweden | TG: @HardVpn_robot t.me/rjsxrd (VLESS)'
-  type: vless
-  server: 88.216.130.34
-  port: 443
-  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
-  udp: true
-  network: grpc
-  tls: true
-  servername: push.shiftsforge.com
-  client-fingerprint: ios
-  reality-opts:
-    public-key: EKVT5heetj1N0oZw-GgZqPc5TNnOTRFKfPdSZvQpmCI
-    short-id: 349f9f0a3b3c50ea
-  grpc-opts:
-    grpc-service-name: stats.v1.MetricsService
-- name: '(19) - 🇷🇺 Russian Federation | TG: @HardVpn_robot t.me/rjsxrd (VLESS)'
-  type: vless
-  server: xssite.webredirect.org
-  port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  udp: true
-  network: grpc
-  tls: true
-  servername: xssite.webredirect.org
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: grpc-ru
-- name: (20) - 🇷🇺 Russia [*CIDR] t.me/rjsxrd (VLESS)
-  type: vless
-  server: 200.169.179.233
-  port: 443
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-  udp: true
-  network: grpc
-  tls: true
-  servername: vps3.nemnogogo.com
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
-- name: (21) - [406ms (VLESS)
-  type: vless
-  server: vps3.nemnogogo.com
-  port: 443
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-  udp: true
-  network: grpc
-  tls: true
-  servername: vps3.nemnogogo.com
-  client-fingerprint: edge
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
-- name: (22) - [335ms (VLESS)
-  type: vless
-  server: e6d5a0g.nl1.h1clayd.click
-  port: 443
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  udp: true
-  network: grpc
-  tls: true
-  servername: e6d5a0g.nl1.h1clayd.click
-  client-fingerprint: safari
-  reality-opts:
-    public-key: rC0P9Nemb56CF3CeqfpFGtKWsHBiv4d_60oYXlMRUTI
-    short-id: 3b000ab2b01eaa42
-  grpc-opts:
-    grpc-service-name: 2b7274e5a1b6
-- name: (23) - 🇪🇺 AetrisVPN t.me/rjsxrd (VLESS)
+- name: (18) - 🇪🇺 AetrisVPN t.me/rjsxrd (VLESS)
   type: vless
   server: 51.158.206.26
   port: 23576
@@ -283,66 +210,14 @@ proxies:
   network: raw
   tls: true
   servername: fuck.rkn
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-- name: (24) - 🇳🇱 (VLESS)
-  type: vless
-  server: 51.158.206.86
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  udp: true
-  network: tcp
-  tls: true
-  servername: fuck.rkn
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-- name: (25) - 🇳🇱 AetrisVPN t.me/rjsxrd (VLESS)
-  type: vless
-  server: 51.158.206.87
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  udp: true
-  network: tcp
-  tls: true
-  servername: fuck.rkn
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-- name: (26) - 🇷🇺 Russia [*CIDR] t.me/rjsxrd (VLESS)
-  type: vless
-  server: 201.24.116.192
-  port: 443
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-  udp: true
-  network: grpc
-  tls: true
-  servername: vps3.nemnogogo.com
   client-fingerprint: edge
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
-- name: (27) - 🇳🇱 AetrisVPN t.me/rjsxrd (VLESS)
-  type: vless
-  server: 51.15.16.68
-  port: 2053
-  uuid: 2e7c6265-6933-4a91-bd43-b4fd2e9566c8
-  udp: true
-  network: tcp
-  tls: true
-  servername: www.apple.com
-  client-fingerprint: chrome
+  flow: xtls-rprx-vision
   reality-opts:
-    public-key: nyBUWOwOLHOrVSomGfHaPjt-lgbSGk-XSv89voR6T3o
-    short-id: e9272cf492b43a48
-- name: (28) - 🇳🇱 AetrisVPN t.me/rjsxrd (VLESS)
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+- name: '(19) - 🇳🇱 [VL] Нидерланды #4295 | РосТуннель t.me/rjsxrd (VLESS)'
   type: vless
-  server: 51.158.206.93
+  server: 51.158.206.103
   port: 23576
   uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
   udp: true
@@ -353,36 +228,58 @@ proxies:
   flow: xtls-rprx-vision
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-- name: (29) - [OpenRay] 🇳🇱NL-172 (VLESS)
+- name: (20) - [OpenRay] 🇺🇸US-717 (VLESS)
+  type: vless
+  server: 38.107.232.36
+  port: 80
+  uuid: 18cf8db1-9f86-43f7-baa0-382efb7f2dfa
+  udp: true
+  network: ws
+  ws-opts:
+    path: /vless/
+- name: (21) - 法国_120215085 t.me/rjsxrd (VLESS)
   type: vless
   server: 51.158.206.29
   port: 23576
   uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
   udp: true
-  network: tcp
+  network: raw
   tls: true
   servername: fuck.rkn
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
-- name: (30) - [OpenRay] 🇳🇱NL-28 (VLESS)
+- name: '(22) - 🌀 CYBERPORTAL | White Keys #1011 t.me/rjsxrd (VLESS)'
   type: vless
   server: 51.158.206.96
   port: 23576
   uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
   udp: true
-  network: tcp
+  network: raw
   tls: true
   servername: fuck.rkn
-  client-fingerprint: random
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-- name: (31) - Бесплатный (VMESS)
+    short-id: '01'
+- name: '(23) - 🇷🇺 Russian Federation | TG: @HardVpn_robot t.me/rjsxrd (VLESS)'
+  type: vless
+  server: xssite.webredirect.org
+  port: 443
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  udp: true
+  network: grpc
+  tls: true
+  servername: xssite.webredirect.org
+  client-fingerprint: edge
+  grpc-opts:
+    grpc-service-name: grpc-ru
+- name: '(24) - 🇫🇷 [VM] Франция #2602 | РосТуннель t.me/rjsxrd (VMESS)'
   type: vmess
-  server: 23.162.152.127
+  server: 79.137.99.183
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -391,7 +288,115 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: '(32) - 🌀 CYBERPORTAL | White Keys #411 t.me/rjsxrd (VLESS)'
+- name: (25) - 🇪🇺 AetrisVPN t.me/rjsxrd (VLESS)
+  type: vless
+  server: 51.158.206.87
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  udp: true
+  network: tcp
+  tls: true
+  servername: fuck.rkn
+  client-fingerprint: edge
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+- name: (26) - 🇷🇺 Russia (сервер) | 🇷🇺 Russia (выход 129.101.105.29) | @RaViraNet
+    t.me/rjsxrd (VLESS)
+  type: vless
+  server: 200.169.179.233
+  port: 443
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+  udp: true
+  network: grpc
+  tls: true
+  servername: vps3.nemnogogo.com
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+- name: '(27) - 🌀 CYBERPORTAL | White Keys #829 t.me/rjsxrd (VLESS)'
+  type: vless
+  server: 51.158.206.80
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  udp: true
+  network: raw
+  tls: true
+  servername: fuck.rkn
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+- name: (28) - 🇪🇺 AetrisVPN t.me/rjsxrd (VLESS)
+  type: vless
+  server: 51.158.206.34
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  udp: true
+  network: tcp
+  tls: true
+  servername: fuck.rkn
+  client-fingerprint: edge
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+- name: '(29) - 🇳🇱 [VL] Нидерланды #795 | РосТуннель t.me/rjsxrd (VLESS)'
+  type: vless
+  server: 51.158.206.19
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  udp: true
+  network: tcp
+  tls: true
+  servername: fuck.rkn
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+- name: (30) - 法国_120215082 t.me/rjsxrd (VLESS)
+  type: vless
+  server: 51.158.206.97
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  udp: true
+  network: tcp
+  tls: true
+  servername: fuck.rkn
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+- name: '(31) - 🇳🇱 [VL] Нидерланды #1760 | РосТуннель t.me/rjsxrd (VLESS)'
+  type: vless
+  server: 51.158.206.12
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  udp: true
+  network: raw
+  tls: true
+  servername: fuck.rkn
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+- name: '(32) - 🇳🇱 [VM] Нидерланды #827 | РосТуннель t.me/rjsxrd (VMESS)'
+  type: vmess
+  server: 209.38.42.238
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: '(33) - 🌀 CYBERPORTAL | White Keys #411 t.me/rjsxrd (VLESS)'
   type: vless
   server: edge.bookmai.com
   port: 443
@@ -404,81 +409,47 @@ proxies:
   flow: xtls-rprx-vision
   reality-opts:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-- name: (33) - AetrisVPN (VLESS)
+- name: '(34) - 🇳🇱 [VL] Нидерланды #3584 | РосТуннель t.me/rjsxrd (VLESS)'
   type: vless
-  server: 51.89.194.151
-  port: 2053
-  uuid: 7a321450-69a3-4fe5-b347-ad2169e5d284
+  server: 51.158.206.8
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
   udp: true
   network: tcp
   tls: true
-  servername: www.apple.com
+  servername: fuck.rkn
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+- name: '(35) - 🇳🇱 [VL] Нидерланды #2618 | РосТуннель t.me/rjsxrd (VLESS)'
+  type: vless
+  server: 51.158.206.20
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  udp: true
+  network: tcp
+  tls: true
+  servername: fuck.rkn
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+- name: '(36) - 🇮🇹 Italy | TG: @HardVpn_robot t.me/rjsxrd (VLESS)'
+  type: vless
+  server: 217.60.57.76
+  port: 8443
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  udp: true
+  network: raw
+  tls: true
+  servername: glyphs.larchstatic.com
   client-fingerprint: firefox
-  reality-opts:
-    public-key: OZR8SI6JUFl7nNcJHJb9gMFs_l9so3FRoYVHGNE9MFA
-    short-id: c36042c276917a43
-- name: (34) - 🇳🇱 AetrisVPN t.me/rjsxrd (VLESS)
-  type: vless
-  server: 51.158.206.25
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  udp: true
-  network: tcp
-  tls: true
-  servername: fuck.rkn
-  client-fingerprint: chrome
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-- name: (35) - Бесплатный (VMESS)
-  type: vmess
-  server: 188.166.81.135
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: (36) - [OpenRay] 🇰🇷KR-27 (VLESS)
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
-- name: (37) - 🇳🇱 (VLESS)
-  type: vless
-  server: 51.158.206.34
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  udp: true
-  network: tcp
-  tls: true
-  servername: fuck.rkn
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-- name: (38) -  t.me/rjsxrd (VMESS)
-  type: vmess
-  server: 209.38.42.238
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: (39) - [303ms (VLESS)
+    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+    short-id: c41e35299956dfb4
+- name: '(37) - 🇩🇪 Germany | TG: @HardVpn_robot t.me/rjsxrd (VLESS)'
   type: vless
   server: 152.53.182.222
   port: 8443
@@ -492,35 +463,61 @@ proxies:
   reality-opts:
     public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
     short-id: 10e6b484e4ec
-- name: (40) - [301ms (VLESS)
+- name: (38) - [OpenRay] 🇰🇷KR-27 (VLESS)
   type: vless
-  server: 91.107.185.86
-  port: 16893
-  uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   udp: true
-  network: tcp
-  tls: true
-  servername: play.google.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I
-    short-id: 849711f2b99d1176
-- name: (41) - [301ms (VLESS)
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: '(39) - 🇨🇦 [VL] Канада #5780 | РосТуннель t.me/rjsxrd (VLESS)'
   type: vless
-  server: 51.77.217.70
+  server: 208.69.78.217
   port: 2053
-  uuid: d4ff3428-d624-4ce6-837a-713b14d3841d
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
   udp: true
   network: tcp
   tls: true
-  servername: www.cloudflare.com
+  servername: www.apple.com
   client-fingerprint: chrome
   reality-opts:
-    public-key: ekzDelSQeyL_mkDLybS2AbFV4Iw5zA632HfEmAUnSHA
-    short-id: a20cbc598110b179
-- name: (42) -  t.me/rjsxrd (VMESS)
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+    short-id: e5bf7369f94cab43
+- name: (40) - 🇩🇪 AetrisVPN t.me/rjsxrd (VLESS)
+  type: vless
+  server: 62.93.166.168
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: ios
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: (41) - 🇩🇪 AetrisVPN t.me/rjsxrd (VLESS)
+  type: vless
+  server: 23.166.88.229
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: ios
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: '(42) - 🇸🇪 [VM] Швеция #501 | РосТуннель t.me/rjsxrd (VMESS)'
   type: vmess
-  server: 138.199.55.230
+  server: 62.93.166.184
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -529,20 +526,72 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: (43) - Бесплатный (VLESS)
+- name: '(43) - 🇫🇷 [VL] Франция #6304 | РосТуннель t.me/rjsxrd (VLESS)'
   type: vless
-  server: 5da0f2t.de40.h1clayd.shop
-  port: 443
-  uuid: 89424034-d8de-4173-98b6-ef0a85b8c98f
+  server: 54.37.136.194
+  port: 2053
+  uuid: 085537b0-9060-48a2-b6bc-4fe6ba71c802
   udp: true
   network: tcp
   tls: true
-  servername: 5da0f2t.de40.h1clayd.shop
-  client-fingerprint: firefox
+  servername: www.apple.com
+  client-fingerprint: chrome
   reality-opts:
-    public-key: wlk0wR76szPRM8sZx_s0ARqzHreR-JYQGh8lW2wNFlg
-    short-id: 940b4190cc186320
-- name: (44) - .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] VK t.me/rjsxrd (VLESS)
+    public-key: pm3ipyg_kGjvoIz3_y1nm4BnrknM6JevsjKPv9kgWw8
+    short-id: cc7bef2d25bcaed0
+- name: '(44) - 🇰🇬 [VL] Киргизия #7078 | РосТуннель t.me/rjsxrd (VLESS)'
+  type: vless
+  server: 62.93.166.155
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: (45) - 🇦🇲 AetrisVPN t.me/rjsxrd (VLESS)
+  type: vless
+  server: 138.199.55.246
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: edge
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: (46) - 🇪🇺 AetrisVPN t.me/rjsxrd (VLESS)
+  type: vless
+  server: 91.107.185.86
+  port: 16893
+  uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
+  udp: true
+  network: tcp
+  tls: true
+  servername: play.google.com
+  client-fingerprint: edge
+  reality-opts:
+    public-key: dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I
+    short-id: 849711f2b99d1176
+- name: (47) - [OpenRay] 🇷🇺RU-100 (VLESS)
+  type: vless
+  server: 45.138.100.248
+  port: 14430
+  uuid: ae908ff5-f749-402c-af25-e6e9aef4d6bb
+  udp: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 45.138.100.248
+- name: '(48) - 🇷🇺 Russian Federation | TG: @HardVpn_robot t.me/rjsxrd (VLESS)'
   type: vless
   server: 212.233.90.78
   port: 443
@@ -551,138 +600,88 @@ proxies:
   network: tcp
   tls: true
   servername: birch-ledger.justext.space
-  client-fingerprint: firefox
+  client-fingerprint: safari
   flow: xtls-rprx-vision
   reality-opts:
     public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
     short-id: 2c6df23e
-- name: '(45) - 🌀 CYBERPORTAL | White Keys #699 t.me/rjsxrd (VLESS)'
+- name: (49) - [OpenRay] 🇧🇾BY-12 (VLESS)
   type: vless
-  server: 136.148.83.71
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  network: tcp
-  tls: true
-  servername: wccfu-ru-79dc.my-fade.cloud
-  client-fingerprint: qq
-- name: (46) - tg:VLESSFORU (VLESS)
-  type: vless
-  server: 147.45.97.130
-  port: 2066
-  uuid: 4bec3709-0954-4173-ae59-3dee6cb8b961
-  udp: true
-  network: tcp
-  tls: true
-  servername: google.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: kLCwYNBhCg68BQah9El1lNg6GQ7-7Y7xfTtIs6MiTEg
-    short-id: 1b2a3f
-- name: (47) - Бесплатный (VLESS)
-  type: vless
-  server: 188.130.233.148
-  port: 8501
-  uuid: 197af7cf-339b-42d7-a398-a25c07be2dec
-  udp: true
-  network: tcp
-  tls: true
-  servername: satube.karzino-connected.com
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: (48) - 🇷🇺 Russia | 🌐 [*CIDR] t.me/rjsxrd (VLESS)
-  type: vless
-  server: xsru2.freeddns.org
-  port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  server: 178.172.227.228
+  port: 14430
+  uuid: b6e5dc56-836f-48c1-9163-b0b0b43b647d
   udp: true
   network: ws
-  tls: true
-  servername: xsru2.freeddns.org
-  client-fingerprint: random
   ws-opts:
-    path: /wsru
+    path: /vless
     headers:
-      Host: xsru2.freeddns.org
-- name: (49) - 俄罗斯 (30) t.me/rjsxrd (VLESS)
-  type: vless
-  server: 136.148.83.69
-  port: 443
-  uuid: 7dff1be7-b930-0001-a8ad-dc7850168215
+      Host: 178.172.227.228
+- name: '(50) - 🇿🇦 [SS] ЮАР #803 | РосТуннель t.me/rjsxrd (SS)'
+  type: ss
+  server: 185.230.230.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  network: tcp
-  tls: true
-  servername: szqbx-ru-77dc.my-fade.cloud
-  client-fingerprint: chrome
-- name: '(50) - 🇷🇺 Russian Federation | TG: @HardVpn_robot t.me/rjsxrd (VLESS)'
-  type: vless
-  server: 168.113.143.31
-  port: 443
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  udp: true
-  network: tcp
-  tls: true
-  servername: glyphs.larchstatic.com
-  client-fingerprint: safari
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
-    short-id: c41e35299956dfb4
 proxy-groups:
 - name: TOP
   type: select
   proxies:
-  - (01) - [OpenRay] 🌐XX-675 (VMESS)
-  - (02) - [OpenRay] 🌐XX-29 (VMESS)
-  - (03) - [OpenRay] 🇺🇸US-717 (VLESS)
-  - (04) - [OpenRay] 🇺🇸US-988 (VLESS)
-  - (05) - [OpenRay] 🇺🇸US-1656 (VLESS)
-  - (06) - [OpenRay] 🇺🇸US-1837 (VLESS)
+  - (01) - [OpenRay] 🇺🇸US-988 (VLESS)
+  - (02) - [OpenRay] 🇺🇸US-1837 (VLESS)
+  - (03) - [OpenRay] 🇺🇸US-1656 (VLESS)
+  - '(04) - 🇨🇿 [SS] Чехия #4566 | РосТуннель t.me/rjsxrd (SS)'
+  - '(05) - 🇨🇦 [VM] Канада #431 | РосТуннель t.me/rjsxrd (VMESS)'
+  - (06) - [OpenRay] 🌐XX-29 (VMESS)
   - (07) - [OpenRay] 🇺🇸US-781 (VMESS)
-  - (08) - [OpenRay] 🇺🇸US-30 (SS)
-  - '(09) - 🌀 CYBERPORTAL | White List Lite #91 t.me/rjsxrd (VMESS)'
-  - (10) - [OpenRay] 🇿🇦ZA-11 (SS)
-  - (11) - [OpenRay] 🇺🇸US-1190 (VLESS)
-  - (12) - [OpenRay] 🇺🇸US-1121 (VLESS)
-  - (13) - [OpenRay] 🇺🇸US-1900 (VLESS)
-  - (14) - Бесплатный (VLESS)
-  - (15) - 🇷🇺 Russia | 🌐 [*CIDR] t.me/rjsxrd (VLESS)
-  - (16) - Бесплатный (VLESS)
-  - (17) - [317ms (VLESS)
-  - '(18) - 🇸🇪 Sweden | TG: @HardVpn_robot t.me/rjsxrd (VLESS)'
-  - '(19) - 🇷🇺 Russian Federation | TG: @HardVpn_robot t.me/rjsxrd (VLESS)'
-  - (20) - 🇷🇺 Russia [*CIDR] t.me/rjsxrd (VLESS)
-  - (21) - [406ms (VLESS)
-  - (22) - [335ms (VLESS)
-  - (23) - 🇪🇺 AetrisVPN t.me/rjsxrd (VLESS)
-  - (24) - 🇳🇱 (VLESS)
-  - (25) - 🇳🇱 AetrisVPN t.me/rjsxrd (VLESS)
-  - (26) - 🇷🇺 Russia [*CIDR] t.me/rjsxrd (VLESS)
-  - (27) - 🇳🇱 AetrisVPN t.me/rjsxrd (VLESS)
-  - (28) - 🇳🇱 AetrisVPN t.me/rjsxrd (VLESS)
-  - (29) - [OpenRay] 🇳🇱NL-172 (VLESS)
-  - (30) - [OpenRay] 🇳🇱NL-28 (VLESS)
-  - (31) - Бесплатный (VMESS)
-  - '(32) - 🌀 CYBERPORTAL | White Keys #411 t.me/rjsxrd (VLESS)'
-  - (33) - AetrisVPN (VLESS)
-  - (34) - 🇳🇱 AetrisVPN t.me/rjsxrd (VLESS)
-  - (35) - Бесплатный (VMESS)
-  - (36) - [OpenRay] 🇰🇷KR-27 (VLESS)
-  - (37) - 🇳🇱 (VLESS)
-  - (38) -  t.me/rjsxrd (VMESS)
-  - (39) - [303ms (VLESS)
-  - (40) - [301ms (VLESS)
-  - (41) - [301ms (VLESS)
-  - (42) -  t.me/rjsxrd (VMESS)
-  - (43) - Бесплатный (VLESS)
-  - (44) - .𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] VK t.me/rjsxrd (VLESS)
-  - '(45) - 🌀 CYBERPORTAL | White Keys #699 t.me/rjsxrd (VLESS)'
-  - (46) - tg:VLESSFORU (VLESS)
-  - (47) - Бесплатный (VLESS)
-  - (48) - 🇷🇺 Russia | 🌐 [*CIDR] t.me/rjsxrd (VLESS)
-  - (49) - 俄罗斯 (30) t.me/rjsxrd (VLESS)
-  - '(50) - 🇷🇺 Russian Federation | TG: @HardVpn_robot t.me/rjsxrd (VLESS)'
+  - (08) - [OpenRay] 🌐XX-675 (VMESS)
+  - '(09) - 🇺🇸 [SS] США #46 | РосТуннель t.me/rjsxrd (SS)'
+  - '(10) - 🇺🇸 [SS] США #5063 | РосТуннель t.me/rjsxrd (SS)'
+  - '(11) - 🇨🇭 [VL] Швейцария #922 | РосТуннель t.me/rjsxrd (VLESS)'
+  - (12) - 🇷🇺 Russia (сервер) | 🇷🇺 Russia (выход 129.101.105.29) | @RaViraNet t.me/rjsxrd
+    (VLESS)
+  - '(13) - 🇺🇸 [VM] США #289 | РосТуннель t.me/rjsxrd (VMESS)'
+  - (14) - 🇷🇺 Russia (сервер) | 🇷🇺 Russia (выход 129.101.105.29) | @RaViraNet t.me/rjsxrd
+    (VLESS)
+  - (15) - 🇷🇺 Russia (сервер) | 🇷🇺 Russia (выход 129.101.105.29) | @RaViraNet t.me/rjsxrd
+    (VLESS)
+  - (16) - [OpenRay] 🇺🇸US-1121 (VLESS)
+  - (17) - 🇷🇺 Russia (сервер) | 🇷🇺 Russia (выход 147.45.175.81) | @RaViraNet t.me/rjsxrd
+    (VLESS)
+  - (18) - 🇪🇺 AetrisVPN t.me/rjsxrd (VLESS)
+  - '(19) - 🇳🇱 [VL] Нидерланды #4295 | РосТуннель t.me/rjsxrd (VLESS)'
+  - (20) - [OpenRay] 🇺🇸US-717 (VLESS)
+  - (21) - 法国_120215085 t.me/rjsxrd (VLESS)
+  - '(22) - 🌀 CYBERPORTAL | White Keys #1011 t.me/rjsxrd (VLESS)'
+  - '(23) - 🇷🇺 Russian Federation | TG: @HardVpn_robot t.me/rjsxrd (VLESS)'
+  - '(24) - 🇫🇷 [VM] Франция #2602 | РосТуннель t.me/rjsxrd (VMESS)'
+  - (25) - 🇪🇺 AetrisVPN t.me/rjsxrd (VLESS)
+  - (26) - 🇷🇺 Russia (сервер) | 🇷🇺 Russia (выход 129.101.105.29) | @RaViraNet t.me/rjsxrd
+    (VLESS)
+  - '(27) - 🌀 CYBERPORTAL | White Keys #829 t.me/rjsxrd (VLESS)'
+  - (28) - 🇪🇺 AetrisVPN t.me/rjsxrd (VLESS)
+  - '(29) - 🇳🇱 [VL] Нидерланды #795 | РосТуннель t.me/rjsxrd (VLESS)'
+  - (30) - 法国_120215082 t.me/rjsxrd (VLESS)
+  - '(31) - 🇳🇱 [VL] Нидерланды #1760 | РосТуннель t.me/rjsxrd (VLESS)'
+  - '(32) - 🇳🇱 [VM] Нидерланды #827 | РосТуннель t.me/rjsxrd (VMESS)'
+  - '(33) - 🌀 CYBERPORTAL | White Keys #411 t.me/rjsxrd (VLESS)'
+  - '(34) - 🇳🇱 [VL] Нидерланды #3584 | РосТуннель t.me/rjsxrd (VLESS)'
+  - '(35) - 🇳🇱 [VL] Нидерланды #2618 | РосТуннель t.me/rjsxrd (VLESS)'
+  - '(36) - 🇮🇹 Italy | TG: @HardVpn_robot t.me/rjsxrd (VLESS)'
+  - '(37) - 🇩🇪 Germany | TG: @HardVpn_robot t.me/rjsxrd (VLESS)'
+  - (38) - [OpenRay] 🇰🇷KR-27 (VLESS)
+  - '(39) - 🇨🇦 [VL] Канада #5780 | РосТуннель t.me/rjsxrd (VLESS)'
+  - (40) - 🇩🇪 AetrisVPN t.me/rjsxrd (VLESS)
+  - (41) - 🇩🇪 AetrisVPN t.me/rjsxrd (VLESS)
+  - '(42) - 🇸🇪 [VM] Швеция #501 | РосТуннель t.me/rjsxrd (VMESS)'
+  - '(43) - 🇫🇷 [VL] Франция #6304 | РосТуннель t.me/rjsxrd (VLESS)'
+  - '(44) - 🇰🇬 [VL] Киргизия #7078 | РосТуннель t.me/rjsxrd (VLESS)'
+  - (45) - 🇦🇲 AetrisVPN t.me/rjsxrd (VLESS)
+  - (46) - 🇪🇺 AetrisVPN t.me/rjsxrd (VLESS)
+  - (47) - [OpenRay] 🇷🇺RU-100 (VLESS)
+  - '(48) - 🇷🇺 Russian Federation | TG: @HardVpn_robot t.me/rjsxrd (VLESS)'
+  - (49) - [OpenRay] 🇧🇾BY-12 (VLESS)
+  - '(50) - 🇿🇦 [SS] ЮАР #803 | РосТуннель t.me/rjsxrd (SS)'
   - DIRECT
 rules:
 - MATCH,TOP
