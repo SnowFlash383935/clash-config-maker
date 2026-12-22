@@ -16,7 +16,41 @@ proxies:
   flow: xtls-rprx-vision
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-- name: (02) - [OpenRay] 🌐XX-29 (VMESS)
+- name: (02) - [OpenRay] 🇺🇸US-30 (SS)
+  type: ss
+  server: 193.151.163.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '(03) - 🇿🇦 [SS] ЮАР #772 | РосТуннель t.me/rjsxrd (SS)'
+  type: ss
+  server: 185.230.230.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: (04) - [OpenRay] 🇺🇸US-717 (VLESS)
+  type: vless
+  server: 38.107.232.36
+  port: 80
+  uuid: 18cf8db1-9f86-43f7-baa0-382efb7f2dfa
+  udp: true
+  network: ws
+  ws-opts:
+    path: /vless/
+- name: (05) - [OpenRay] 🇺🇸US-781 (VMESS)
+  type: vmess
+  server: 172.111.38.246
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: (06) - [OpenRay] 🌐XX-29 (VMESS)
   type: vmess
   server: 172.67.190.164
   port: 443
@@ -31,17 +65,126 @@ proxies:
     path: /hls/cctv5phd.m3u8
     headers:
       Host: guanwang.awsno.com
-- name: (03) - [OpenRay] 🇿🇦ZA-11 (SS)
-  type: ss
-  server: 185.230.230.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: (07) - [OpenRay] 🇰🇷KR-27 (VLESS)
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   udp: true
-- name: (04) - [OpenRay] 🇺🇸US-781 (VMESS)
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: '(08) - 🇸🇪 [VL] Швеция #329 | РосТуннель t.me/rjsxrd (VLESS)'
+  type: vless
+  server: 164.37.224.245
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  network: grpc
+  tls: true
+  servername: 961ec0g.nl13.h1clayd.click
+  client-fingerprint: edge
+  reality-opts:
+    public-key: xn7KVKS5MOnsFrYrEeRS04JssBCOxh12rxegaDFyGkA
+    short-id: 6d289ff0f47c0aac
+  grpc-opts:
+    grpc-service-name: 7d5abcd7d8a1
+- name: '(09) - 🇳🇱 [SS] Нидерланды #4031 | РосТуннель t.me/rjsxrd (SS)'
+  type: ss
+  server: 193.29.139.234
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: 4a2rfixophdjffa8KVA4Aa
+  udp: true
+- name: (10) - 荷兰_122120093 t.me/rjsxrd (VLESS)
+  type: vless
+  server: 95.155.131.34
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: (11) - 荷兰_122120642 t.me/rjsxrd (VLESS)
+  type: vless
+  server: 95.155.131.88
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: (12) - 阿联酋_122120058 t.me/rjsxrd (VLESS)
+  type: vless
+  server: 151.242.31.106
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: (13) - 荷兰_122120060 t.me/rjsxrd (VLESS)
+  type: vless
+  server: 95.155.131.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: (14) - 丹麦_122120042 t.me/rjsxrd (VLESS)
+  type: vless
+  server: 158.173.199.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: '(15) - 🇺🇸 [VL] США #1571 | РосТуннель t.me/rjsxrd (VLESS)'
+  type: vless
+  server: edge.bookmai.com
+  port: 443
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  udp: true
+  network: tcp
+  tls: true
+  servername: mother-earth.fyi
+  client-fingerprint: edge
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+- name: '(16) - 🇳🇱 [VM] Нидерланды #6806 | РосТуннель t.me/rjsxrd (VMESS)'
   type: vmess
-  server: 172.111.38.246
-  port: 1270
+  server: 158.173.196.70
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -49,555 +192,143 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: '(05) - 🇨🇦 [VM] Канада #862 | РосТуннель t.me/rjsxrd (VMESS)'
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-- name: '(06) - 🇨🇦 [VM] Канада #429 | РосТуннель t.me/rjsxrd (VMESS)'
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  servername: learn.healthcarejobshubenhancemedicalprofessionalskillstoday.com
-- name: '(07) - 🇺🇸 [SS] США #3692 | РосТуннель t.me/rjsxrd (SS)'
-  type: ss
-  server: 185.215.132.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: (08) - [OpenRay] 🇺🇸US-30 (SS)
-  type: ss
-  server: 193.151.163.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: (09) - [OpenRay] 🇺🇸US-717 (VLESS)
+- name: '(17) - 🇳🇱 [VL] Нидерланды #5005 | РосТуннель t.me/rjsxrd (VLESS)'
   type: vless
-  server: 38.107.232.36
+  server: 158.173.198.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: (18) - [OpenRay] 🌐XX-384 (VLESS)
+  type: vless
+  server: 188.114.97.6
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  network: ws
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: firefox
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: (19) - AetrisVPN (VLESS)
+  type: vless
+  server: 151.241.173.122
+  port: 443
+  uuid: 61e05716-d2dd-47e0-914e-8d1eb6e7f952
+  udp: true
+  network: raw
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: safari
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: IkfL34MRRnevuuUTIL21FaLNPO5YycYiMlSykwu6_FA
+    short-id: 4fc5cca298754087
+- name: (20) - 荷兰_122120058 t.me/rjsxrd (VLESS)
+  type: vless
+  server: 202.50.253.52
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: (21) - 美国_1221203357 t.me/rjsxrd (VLESS)
+  type: vless
+  server: 62.93.166.168
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: edge
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: (22) - 伊朗_122120219 t.me/rjsxrd (VLESS)
+  type: vless
+  server: 151.247.88.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: '(23) - 🇵🇱 Poland | TG: @HardVpn_robot t.me/rjsxrd (VLESS)'
+  type: vless
+  server: 150.241.87.52
+  port: 443
+  uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
+  udp: true
+  network: tcp
+  tls: true
+  servername: pl.galacticworld.online
+  client-fingerprint: qq
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4
+- name: (24) - 🇩🇪 Germany (сервер) | 🌐 Выход не определён | @RaViraNet t.me/rjsxrd
+    (VLESS)
+  type: vless
+  server: 170.62.194.100
+  port: 443
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  udp: true
+  network: tcp
+  tls: true
+  servername: anytype.io
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+- name: (25) - [OpenRay] 🇩🇪DE-29 (VLESS)
+  type: vless
+  server: 57.129.41.216
   port: 80
-  uuid: 18cf8db1-9f86-43f7-baa0-382efb7f2dfa
+  uuid: 18535741-e8b3-4b43-9348-785b55936751
   udp: true
   network: ws
   ws-opts:
     path: /vless/
-- name: '(10) - 🇳🇱 [SS] Нидерланды #3183 | РосТуннель t.me/rjsxrd (SS)'
-  type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '(11) - 🇲🇪 [VM] Черногория #7428 | РосТуннель t.me/rjsxrd (VMESS)'
+    headers:
+      Host: OV-Germany1.09vpn.com
+- name: '(26) - 🇫🇷 [VM] Франция #3310 | РосТуннель t.me/rjsxrd (VMESS)'
   type: vmess
-  server: 151.242.31.78
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 145.239.55.210
+  port: 80
+  uuid: 9315d5cd-56fd-40c9-83c8-d5a26aaded8f
   alterId: 0
   cipher: auto
   udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: (12) - 英国_122111286 t.me/rjsxrd (VLESS)
-  type: vless
-  server: 87.82.61.61
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: (13) - 🇩🇪 机场推荐:dafei.de 德国 173 t.me/rjsxrd (VLESS)
-  type: vless
-  server: 151.242.31.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: (14) -  t.me/rjsxrd (VMESS)
-  type: vmess
-  server: 64.204.147.87
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: (15) - 丹麦_122111043 t.me/rjsxrd (VLESS)
-  type: vless
-  server: 158.173.196.80
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: (16) - 🇩🇪 机场推荐:dafei.de 德国 154 t.me/rjsxrd (VLESS)
-  type: vless
-  server: 64.204.147.70
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: (17) - 英国_122111711 t.me/rjsxrd (VLESS)
-  type: vless
-  server: 87.82.206.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: '(18) - 🇦🇪 [VL] ОАЭ #1997 | РосТуннель t.me/rjsxrd (VLESS)'
-  type: vless
-  server: 151.245.149.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: '(19) - 🇩🇪 [VM] Германия #6004 | РосТуннель t.me/rjsxrd (VMESS)'
-  type: vmess
-  server: 64.204.147.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: '(20) - 🇫🇷 [VM] Франция #543 | РосТуннель t.me/rjsxrd (VMESS)'
-  type: vmess
-  server: 23.162.152.127
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: (21) - 🇩🇪 机场推荐:dafei.de 德国 164 t.me/rjsxrd (VLESS)
-  type: vless
-  server: 151.242.31.97
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: '(22) - 🇪🇸 [VM] Испания #6742 | РосТуннель t.me/rjsxrd (VMESS)'
-  type: vmess
-  server: 158.173.198.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: (23) - 伊朗_122111095 t.me/rjsxrd (VLESS)
-  type: vless
-  server: 151.245.149.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: '(24) - 🇫🇷 [VL] Франция #4890 | РосТуннель t.me/rjsxrd (VLESS)'
-  type: vless
-  server: 38.109.228.67
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: '(25) - 🇬🇧 [VL] Великобритания #2552 | РосТуннель t.me/rjsxrd (VLESS)'
-  type: vless
-  server: 82.153.62.88
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: (26) - 美国_1221113677 t.me/rjsxrd (VLESS)
-  type: vless
-  server: 194.45.47.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: (27) - 英国_122111331 t.me/rjsxrd (VLESS)
-  type: vless
-  server: 82.153.62.179
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: (28) - 🇩🇪 德国 | DEU t.me/rjsxrd (VLESS)
-  type: vless
-  server: 82.153.62.43
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: (29) - 英国_122111663 t.me/rjsxrd (VLESS)
-  type: vless
-  server: 38.114.120.242
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: (30) - 英国_122111662 t.me/rjsxrd (VLESS)
-  type: vless
-  server: 82.152.192.208
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: (31) - 美国_1221115112 t.me/rjsxrd (VLESS)
-  type: vless
-  server: 185.164.175.97
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: (32) -  t.me/rjsxrd (VMESS)
-  type: vmess
-  server: 93.177.115.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: (33) - 🇮🇹 意大利 | ITA t.me/rjsxrd (VLESS)
-  type: vless
-  server: 185.164.175.152
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: (34) - 🇪🇸 机场推荐:dafei.de 西班牙 06 t.me/rjsxrd (VLESS)
-  type: vless
-  server: 93.177.115.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: (35) - 丹麦_122111064 t.me/rjsxrd (VLESS)
-  type: vless
-  server: 158.173.198.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: '(36) - 🇩🇪 [VM] Германия #6024 | РосТуннель t.me/rjsxrd (VMESS)'
-  type: vmess
-  server: 82.153.62.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: (37) - 🇩🇪 机场推荐:dafei.de 德国 60 t.me/rjsxrd (VLESS)
-  type: vless
-  server: 82.153.62.188
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: '(38) - 🇫🇷 [VM] Франция #5904 | РосТуннель t.me/rjsxrd (VMESS)'
-  type: vmess
-  server: 38.109.228.232
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: (39) - 🇬🇧 英国 | GBR t.me/rjsxrd (VLESS)
-  type: vless
-  server: 188.191.111.27
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: (40) - 英国_122111295 t.me/rjsxrd (VLESS)
-  type: vless
-  server: 82.152.192.20
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: (41) - 🇮🇹 机场推荐:dafei.de 意大利 17 t.me/rjsxrd (VLESS)
-  type: vless
-  server: 202.50.253.133
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: (42) - 🇨🇭 机场推荐:dafei.de 瑞士 28 t.me/rjsxrd (VLESS)
-  type: vless
-  server: 82.153.233.79
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: (43) - 英国_122111294 t.me/rjsxrd (VLESS)
-  type: vless
-  server: 82.152.192.78
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: '(44) - 🇧🇬 [VM] Болгария #6756 | РосТуннель t.me/rjsxrd (VMESS)'
-  type: vmess
-  server: 202.50.253.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: (45) - 🇮🇹 机场推荐:dafei.de 意大利 22 t.me/rjsxrd (VLESS)
-  type: vless
-  server: 202.50.253.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: (46) -  t.me/rjsxrd (VMESS)
-  type: vmess
-  server: 202.50.253.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: '(47) - 🇫🇷 [VL] Франция #3029 | РосТуннель t.me/rjsxrd (VLESS)'
-  type: vless
-  server: 172.99.189.133
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: '(48) - 🇲🇪 [VM] Черногория #6758 | РосТуннель t.me/rjsxrd (VMESS)'
-  type: vmess
-  server: 202.50.253.105
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: (49) - 英国_122111315 t.me/rjsxrd (VLESS)
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: google.whatsapp.snapp.torob.basalam.fortresshost.ir.
+- name: (27) - 英国_122120338 t.me/rjsxrd (VLESS)
   type: vless
   server: 82.40.51.7
   port: 52014
@@ -611,71 +342,133 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: '(50) - 🇸🇪 [VM] Швеция #5993 | РосТуннель t.me/rjsxrd (VMESS)'
-  type: vmess
-  server: 151.247.88.89
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: (28) - [OpenRay] 🇬🇷GR-2 (VLESS)
+  type: vless
+  server: 85.90.197.220
+  port: 443
+  uuid: 8f704ed6-9a1a-4d04-94dd-1bff501716de
   udp: true
   network: tcp
   tls: true
-  servername: xmfhlpy.com
+  servername: www.cloudflare.com
+  client-fingerprint: safari
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4
+    short-id: 94acb54627612d43
+- name: (29) - [OpenRay] 🇬🇧GB-28 (VLESS)
+  type: vless
+  server: 57.129.132.223
+  port: 80
+  uuid: 9e20b04d-5a81-4e16-b421-01e502f0aac6
+  udp: true
+  network: ws
+  ws-opts:
+    path: /vless/
+- name: (30) - 🇨🇭 Switzerland (сервер) | 🇨🇭 Switzerland (выход 178.83.210.107) | @RaViraNet
+    t.me/rjsxrd (VLESS)
+  type: vless
+  server: 178.83.209.106
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  network: raw
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: (31) - [OpenRay] 🇩🇪DE-57 (VLESS)
+  type: vless
+  server: 161.97.160.224
+  port: 443
+  uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
+  udp: true
+  network: tcp
+  tls: true
+  servername: passport.yandex.ru
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
+    short-id: e6
+- name: (32) - [OpenRay] 🇮🇳IN-51 (VMESS)
+  type: vmess
+  server: 152.67.8.205
+  port: 80
+  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  servername: in-152.67.8.205-0200
+  ws-opts:
+    path: ''
+    headers:
+      Host: in-152.67.8.205-0200
+- name: (33) - [OpenRay] 🇰🇿KZ-2 (VMESS)
+  type: vmess
+  server: 38.107.234.57
+  port: 80
+  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /vmess/
+    headers:
+      Host: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
+- name: (34) - [OpenRay] 🇦🇪AE-8 (VLESS)
+  type: vless
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  udp: true
+  network: ws
+  ws-opts:
+    path: /vless
 proxy-groups:
 - name: TOP
   type: select
   proxies:
   - (01) - [OpenRay] 🇺🇸US-988 (VLESS)
-  - (02) - [OpenRay] 🌐XX-29 (VMESS)
-  - (03) - [OpenRay] 🇿🇦ZA-11 (SS)
-  - (04) - [OpenRay] 🇺🇸US-781 (VMESS)
-  - '(05) - 🇨🇦 [VM] Канада #862 | РосТуннель t.me/rjsxrd (VMESS)'
-  - '(06) - 🇨🇦 [VM] Канада #429 | РосТуннель t.me/rjsxrd (VMESS)'
-  - '(07) - 🇺🇸 [SS] США #3692 | РосТуннель t.me/rjsxrd (SS)'
-  - (08) - [OpenRay] 🇺🇸US-30 (SS)
-  - (09) - [OpenRay] 🇺🇸US-717 (VLESS)
-  - '(10) - 🇳🇱 [SS] Нидерланды #3183 | РосТуннель t.me/rjsxrd (SS)'
-  - '(11) - 🇲🇪 [VM] Черногория #7428 | РосТуннель t.me/rjsxrd (VMESS)'
-  - (12) - 英国_122111286 t.me/rjsxrd (VLESS)
-  - (13) - 🇩🇪 机场推荐:dafei.de 德国 173 t.me/rjsxrd (VLESS)
-  - (14) -  t.me/rjsxrd (VMESS)
-  - (15) - 丹麦_122111043 t.me/rjsxrd (VLESS)
-  - (16) - 🇩🇪 机场推荐:dafei.de 德国 154 t.me/rjsxrd (VLESS)
-  - (17) - 英国_122111711 t.me/rjsxrd (VLESS)
-  - '(18) - 🇦🇪 [VL] ОАЭ #1997 | РосТуннель t.me/rjsxrd (VLESS)'
-  - '(19) - 🇩🇪 [VM] Германия #6004 | РосТуннель t.me/rjsxrd (VMESS)'
-  - '(20) - 🇫🇷 [VM] Франция #543 | РосТуннель t.me/rjsxrd (VMESS)'
-  - (21) - 🇩🇪 机场推荐:dafei.de 德国 164 t.me/rjsxrd (VLESS)
-  - '(22) - 🇪🇸 [VM] Испания #6742 | РосТуннель t.me/rjsxrd (VMESS)'
-  - (23) - 伊朗_122111095 t.me/rjsxrd (VLESS)
-  - '(24) - 🇫🇷 [VL] Франция #4890 | РосТуннель t.me/rjsxrd (VLESS)'
-  - '(25) - 🇬🇧 [VL] Великобритания #2552 | РосТуннель t.me/rjsxrd (VLESS)'
-  - (26) - 美国_1221113677 t.me/rjsxrd (VLESS)
-  - (27) - 英国_122111331 t.me/rjsxrd (VLESS)
-  - (28) - 🇩🇪 德国 | DEU t.me/rjsxrd (VLESS)
-  - (29) - 英国_122111663 t.me/rjsxrd (VLESS)
-  - (30) - 英国_122111662 t.me/rjsxrd (VLESS)
-  - (31) - 美国_1221115112 t.me/rjsxrd (VLESS)
-  - (32) -  t.me/rjsxrd (VMESS)
-  - (33) - 🇮🇹 意大利 | ITA t.me/rjsxrd (VLESS)
-  - (34) - 🇪🇸 机场推荐:dafei.de 西班牙 06 t.me/rjsxrd (VLESS)
-  - (35) - 丹麦_122111064 t.me/rjsxrd (VLESS)
-  - '(36) - 🇩🇪 [VM] Германия #6024 | РосТуннель t.me/rjsxrd (VMESS)'
-  - (37) - 🇩🇪 机场推荐:dafei.de 德国 60 t.me/rjsxrd (VLESS)
-  - '(38) - 🇫🇷 [VM] Франция #5904 | РосТуннель t.me/rjsxrd (VMESS)'
-  - (39) - 🇬🇧 英国 | GBR t.me/rjsxrd (VLESS)
-  - (40) - 英国_122111295 t.me/rjsxrd (VLESS)
-  - (41) - 🇮🇹 机场推荐:dafei.de 意大利 17 t.me/rjsxrd (VLESS)
-  - (42) - 🇨🇭 机场推荐:dafei.de 瑞士 28 t.me/rjsxrd (VLESS)
-  - (43) - 英国_122111294 t.me/rjsxrd (VLESS)
-  - '(44) - 🇧🇬 [VM] Болгария #6756 | РосТуннель t.me/rjsxrd (VMESS)'
-  - (45) - 🇮🇹 机场推荐:dafei.de 意大利 22 t.me/rjsxrd (VLESS)
-  - (46) -  t.me/rjsxrd (VMESS)
-  - '(47) - 🇫🇷 [VL] Франция #3029 | РосТуннель t.me/rjsxrd (VLESS)'
-  - '(48) - 🇲🇪 [VM] Черногория #6758 | РосТуннель t.me/rjsxrd (VMESS)'
-  - (49) - 英国_122111315 t.me/rjsxrd (VLESS)
-  - '(50) - 🇸🇪 [VM] Швеция #5993 | РосТуннель t.me/rjsxrd (VMESS)'
+  - (02) - [OpenRay] 🇺🇸US-30 (SS)
+  - '(03) - 🇿🇦 [SS] ЮАР #772 | РосТуннель t.me/rjsxrd (SS)'
+  - (04) - [OpenRay] 🇺🇸US-717 (VLESS)
+  - (05) - [OpenRay] 🇺🇸US-781 (VMESS)
+  - (06) - [OpenRay] 🌐XX-29 (VMESS)
+  - (07) - [OpenRay] 🇰🇷KR-27 (VLESS)
+  - '(08) - 🇸🇪 [VL] Швеция #329 | РосТуннель t.me/rjsxrd (VLESS)'
+  - '(09) - 🇳🇱 [SS] Нидерланды #4031 | РосТуннель t.me/rjsxrd (SS)'
+  - (10) - 荷兰_122120093 t.me/rjsxrd (VLESS)
+  - (11) - 荷兰_122120642 t.me/rjsxrd (VLESS)
+  - (12) - 阿联酋_122120058 t.me/rjsxrd (VLESS)
+  - (13) - 荷兰_122120060 t.me/rjsxrd (VLESS)
+  - (14) - 丹麦_122120042 t.me/rjsxrd (VLESS)
+  - '(15) - 🇺🇸 [VL] США #1571 | РосТуннель t.me/rjsxrd (VLESS)'
+  - '(16) - 🇳🇱 [VM] Нидерланды #6806 | РосТуннель t.me/rjsxrd (VMESS)'
+  - '(17) - 🇳🇱 [VL] Нидерланды #5005 | РосТуннель t.me/rjsxrd (VLESS)'
+  - (18) - [OpenRay] 🌐XX-384 (VLESS)
+  - (19) - AetrisVPN (VLESS)
+  - (20) - 荷兰_122120058 t.me/rjsxrd (VLESS)
+  - (21) - 美国_1221203357 t.me/rjsxrd (VLESS)
+  - (22) - 伊朗_122120219 t.me/rjsxrd (VLESS)
+  - '(23) - 🇵🇱 Poland | TG: @HardVpn_robot t.me/rjsxrd (VLESS)'
+  - (24) - 🇩🇪 Germany (сервер) | 🌐 Выход не определён | @RaViraNet t.me/rjsxrd (VLESS)
+  - (25) - [OpenRay] 🇩🇪DE-29 (VLESS)
+  - '(26) - 🇫🇷 [VM] Франция #3310 | РосТуннель t.me/rjsxrd (VMESS)'
+  - (27) - 英国_122120338 t.me/rjsxrd (VLESS)
+  - (28) - [OpenRay] 🇬🇷GR-2 (VLESS)
+  - (29) - [OpenRay] 🇬🇧GB-28 (VLESS)
+  - (30) - 🇨🇭 Switzerland (сервер) | 🇨🇭 Switzerland (выход 178.83.210.107) | @RaViraNet
+    t.me/rjsxrd (VLESS)
+  - (31) - [OpenRay] 🇩🇪DE-57 (VLESS)
+  - (32) - [OpenRay] 🇮🇳IN-51 (VMESS)
+  - (33) - [OpenRay] 🇰🇿KZ-2 (VMESS)
+  - (34) - [OpenRay] 🇦🇪AE-8 (VLESS)
   - DIRECT
 rules:
 - MATCH,TOP
